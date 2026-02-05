@@ -1,0 +1,61 @@
+{
+  "format": 1,
+  "restore": {
+    "/home/flashy/dotnet/2025-p4a-prg-dp-4-udic_belohlav/src/Dp4CompositeMenu/Dp4CompositeMenu.csproj": {}
+  },
+  "projects": {
+    "/home/flashy/dotnet/2025-p4a-prg-dp-4-udic_belohlav/src/Dp4CompositeMenu/Dp4CompositeMenu.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/flashy/dotnet/2025-p4a-prg-dp-4-udic_belohlav/src/Dp4CompositeMenu/Dp4CompositeMenu.csproj",
+        "projectName": "Dp4CompositeMenu",
+        "projectPath": "/home/flashy/dotnet/2025-p4a-prg-dp-4-udic_belohlav/src/Dp4CompositeMenu/Dp4CompositeMenu.csproj",
+        "packagesPath": "/home/flashy/.nuget/packages/",
+        "outputPath": "/home/flashy/dotnet/2025-p4a-prg-dp-4-udic_belohlav/src/Dp4CompositeMenu/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/flashy/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/8.0.122/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

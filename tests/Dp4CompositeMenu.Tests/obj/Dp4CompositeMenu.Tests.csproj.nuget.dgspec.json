@@ -1,0 +1,140 @@
+{
+  "format": 1,
+  "restore": {
+    "/home/flashy/dotnet/2025-p4a-prg-dp-4-udic_belohlav/tests/Dp4CompositeMenu.Tests/Dp4CompositeMenu.Tests.csproj": {}
+  },
+  "projects": {
+    "/home/flashy/dotnet/2025-p4a-prg-dp-4-udic_belohlav/src/Dp4CompositeMenu/Dp4CompositeMenu.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/flashy/dotnet/2025-p4a-prg-dp-4-udic_belohlav/src/Dp4CompositeMenu/Dp4CompositeMenu.csproj",
+        "projectName": "Dp4CompositeMenu",
+        "projectPath": "/home/flashy/dotnet/2025-p4a-prg-dp-4-udic_belohlav/src/Dp4CompositeMenu/Dp4CompositeMenu.csproj",
+        "packagesPath": "/home/flashy/.nuget/packages/",
+        "outputPath": "/home/flashy/dotnet/2025-p4a-prg-dp-4-udic_belohlav/src/Dp4CompositeMenu/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/flashy/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/8.0.122/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/home/flashy/dotnet/2025-p4a-prg-dp-4-udic_belohlav/tests/Dp4CompositeMenu.Tests/Dp4CompositeMenu.Tests.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/flashy/dotnet/2025-p4a-prg-dp-4-udic_belohlav/tests/Dp4CompositeMenu.Tests/Dp4CompositeMenu.Tests.csproj",
+        "projectName": "Dp4CompositeMenu.Tests",
+        "projectPath": "/home/flashy/dotnet/2025-p4a-prg-dp-4-udic_belohlav/tests/Dp4CompositeMenu.Tests/Dp4CompositeMenu.Tests.csproj",
+        "packagesPath": "/home/flashy/.nuget/packages/",
+        "outputPath": "/home/flashy/dotnet/2025-p4a-prg-dp-4-udic_belohlav/tests/Dp4CompositeMenu.Tests/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/flashy/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/home/flashy/dotnet/2025-p4a-prg-dp-4-udic_belohlav/src/Dp4CompositeMenu/Dp4CompositeMenu.csproj": {
+                "projectPath": "/home/flashy/dotnet/2025-p4a-prg-dp-4-udic_belohlav/src/Dp4CompositeMenu/Dp4CompositeMenu.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.NET.Test.Sdk": {
+              "target": "Package",
+              "version": "[17.6.0, )"
+            },
+            "coverlet.collector": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[6.0.0, )"
+            },
+            "xunit": {
+              "target": "Package",
+              "version": "[2.4.2, )"
+            },
+            "xunit.runner.visualstudio": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[2.4.5, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/8.0.122/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

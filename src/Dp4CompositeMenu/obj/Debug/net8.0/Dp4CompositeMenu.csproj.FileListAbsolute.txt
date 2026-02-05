@@ -1,0 +1,14 @@
+/home/flashy/dotnet/2025-p4a-prg-dp-4-udic_belohlav/src/Dp4CompositeMenu/bin/Debug/net8.0/Dp4CompositeMenu
+/home/flashy/dotnet/2025-p4a-prg-dp-4-udic_belohlav/src/Dp4CompositeMenu/bin/Debug/net8.0/Dp4CompositeMenu.deps.json
+/home/flashy/dotnet/2025-p4a-prg-dp-4-udic_belohlav/src/Dp4CompositeMenu/bin/Debug/net8.0/Dp4CompositeMenu.runtimeconfig.json
+/home/flashy/dotnet/2025-p4a-prg-dp-4-udic_belohlav/src/Dp4CompositeMenu/bin/Debug/net8.0/Dp4CompositeMenu.dll
+/home/flashy/dotnet/2025-p4a-prg-dp-4-udic_belohlav/src/Dp4CompositeMenu/bin/Debug/net8.0/Dp4CompositeMenu.pdb
+/home/flashy/dotnet/2025-p4a-prg-dp-4-udic_belohlav/src/Dp4CompositeMenu/obj/Debug/net8.0/Dp4CompositeMenu.GeneratedMSBuildEditorConfig.editorconfig
+/home/flashy/dotnet/2025-p4a-prg-dp-4-udic_belohlav/src/Dp4CompositeMenu/obj/Debug/net8.0/Dp4CompositeMenu.AssemblyInfoInputs.cache
+/home/flashy/dotnet/2025-p4a-prg-dp-4-udic_belohlav/src/Dp4CompositeMenu/obj/Debug/net8.0/Dp4CompositeMenu.AssemblyInfo.cs
+/home/flashy/dotnet/2025-p4a-prg-dp-4-udic_belohlav/src/Dp4CompositeMenu/obj/Debug/net8.0/Dp4CompositeMenu.csproj.CoreCompileInputs.cache
+/home/flashy/dotnet/2025-p4a-prg-dp-4-udic_belohlav/src/Dp4CompositeMenu/obj/Debug/net8.0/Dp4CompositeMenu.dll
+/home/flashy/dotnet/2025-p4a-prg-dp-4-udic_belohlav/src/Dp4CompositeMenu/obj/Debug/net8.0/refint/Dp4CompositeMenu.dll
+/home/flashy/dotnet/2025-p4a-prg-dp-4-udic_belohlav/src/Dp4CompositeMenu/obj/Debug/net8.0/Dp4CompositeMenu.pdb
+/home/flashy/dotnet/2025-p4a-prg-dp-4-udic_belohlav/src/Dp4CompositeMenu/obj/Debug/net8.0/Dp4CompositeMenu.genruntimeconfig.cache
+/home/flashy/dotnet/2025-p4a-prg-dp-4-udic_belohlav/src/Dp4CompositeMenu/obj/Debug/net8.0/ref/Dp4CompositeMenu.dll
